@@ -1,0 +1,24 @@
+# Environment variables
+.env
+backend/.env
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+venv/
+.venv/
+
+# Database
+backend/instance/
+*.db
+
+# Frontend
+node_modules/
+dist/
+
+# Logs
+*.log
+
+# Editor
+.vscode/
