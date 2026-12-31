@@ -37,6 +37,8 @@ def create_app(test_config=None):
 
     # Initialize extensions
     db.init_app(app)
+    with app.app_context():
+        db.create_all()
     csrf.init_app(app)
 
     app.register_blueprint(auth_bp)
