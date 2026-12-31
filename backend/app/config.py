@@ -22,6 +22,7 @@ class Config:
     # Session cookie security
     SESSION_COOKIE_HTTPONLY = True
     SESSION_COOKIE_SAMESITE = os.getenv("SESSION_COOKIE_SAMESITE", "Lax")
+    WTF_CSRF_SSL_STRICT = False
     SESSION_COOKIE_SECURE = (
         os.getenv("SESSION_COOKIE_SECURE", "false").lower() == "true"
     )
