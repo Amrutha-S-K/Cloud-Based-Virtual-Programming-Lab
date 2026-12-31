@@ -17,7 +17,10 @@ def create_app(test_config=None):
     CORS(
         app,
         supports_credentials=True,
-        origins=["http://localhost:5173"]
+        origins=[
+    "http://localhost:5173",
+    "https://cloud-based-virtual-programming-lab.vercel.app"
+]
     )
 
     # Load application settings
