@@ -8,3 +8,4 @@ google-genai>=3.12.0
 gunicorn
 psycopg2-binary
 Flask-Cors
+psycopg[binary]
