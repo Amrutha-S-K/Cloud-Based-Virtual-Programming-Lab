@@ -1,5 +1,5 @@
 
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import {
   NavLink,
   Routes,
@@ -88,19 +88,44 @@ function LogoutButton() {
 
 
 function StudentLayout() {
+  const [activeSection, setActiveSection] = useState(
+    window.location.hash.replace('#', '')
+  )
+
+  useEffect(() => {
+    const updateSection = () => {
+      setActiveSection(window.location.hash.replace('#', ''))
+    }
+
+    window.addEventListener('hashchange', updateSection)
+
+    return () => {
+      window.removeEventListener('hashchange', updateSection)
+    }
+  }, [])
+
   return (
     <div className="app">
       <aside className="sidebar">
         <h2>CodeLab</h2>
         <p className="sidebar-subtitle">Virtual Programming Lab</p>
 
-        <nav>
-          <NavLink to="/" end>Dashboard</NavLink>
-          <NavLink to="/assignments">Assignments</NavLink>
-          <a href="#editor">Code Editor</a>
-          <a href="#submissions">My Submissions</a>
-          <a href="#feedback">AI Feedback</a>
-        </nav>
+        
+      <nav>
+        <NavLink to="/" end>Dashboard</NavLink>
+        <NavLink to="/assignments" end>Assignments</NavLink>
+        <a href="#editor" className={activeSection === 'editor' ? 'active' : ''}>
+  Code Editor
+</a>
+
+<a href="#submissions" className={activeSection === 'submissions' ? 'active' : ''}>
+  My Submissions
+</a>
+
+<a href="#feedback" className={activeSection === 'feedback' ? 'active' : ''}>
+  AI Feedback
+</a>
+      </nav>
 
         <div className="sidebar-bottom">
           <p>Student Workspace</p>

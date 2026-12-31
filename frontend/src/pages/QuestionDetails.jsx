@@ -26,6 +26,7 @@ const [isGeneratingFeedback, setIsGeneratingFeedback] = useState(false)
 const [feedbackError, setFeedbackError] = useState('')
 const [isRunning, setIsRunning] = useState(false)
 
+
   useEffect(() => {
     async function loadQuestion() {
       try {
@@ -236,7 +237,7 @@ const [isRunning, setIsRunning] = useState(false)
     setIsGeneratingFeedback(false)
   }
 }
-  
+
 
   if (loading) {
     return <div className="details-page">Loading question...</div>
@@ -298,7 +299,7 @@ const [isRunning, setIsRunning] = useState(false)
         )}
             </section>
 
-      <section className="content-card editor-section">
+        <section id="editor" className="content-card editor-section">
         <div className="editor-heading">
           <div>
             <h2>Code Editor</h2>
@@ -347,7 +348,7 @@ const [isRunning, setIsRunning] = useState(false)
       </div>
 
       {evaluation && (
-  <section className="content-card evaluation-section">
+    <section id="submissions" className="content-card evaluation-section">
     <h2>Evaluation Results</h2>
 
     <div className="evaluation-summary">
@@ -397,7 +398,7 @@ const [isRunning, setIsRunning] = useState(false)
 )}
 
 {aiFeedback && (
-  <section className="content-card">
+  <section id="feedback" className="content-card">
     <h2>AI-Powered Feedback</h2>
     <div className="ai-feedback-content">
       <ReactMarkdown>{aiFeedback}</ReactMarkdown>
