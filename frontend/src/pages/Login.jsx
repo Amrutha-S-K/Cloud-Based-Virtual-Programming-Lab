@@ -18,7 +18,7 @@ function Login() {
 
     try {
       const csrfResponse = await fetch(
-        'http://localhost:5000/api/auth/csrf',
+        'https://cvpl-backend.onrender.com/api/auth/csrf',
         { credentials: 'include' }
       )
 
@@ -29,7 +29,7 @@ function Login() {
       }
 
       const response = await fetch(
-        'http://localhost:5000/api/auth/login',
+        'https://cvpl-backend.onrender.com/api/auth/login',
         {
           method: 'POST',
           credentials: 'include',

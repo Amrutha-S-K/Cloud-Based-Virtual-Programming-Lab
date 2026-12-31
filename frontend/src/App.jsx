@@ -35,7 +35,7 @@ function LogoutButton() {
 
     try {
       const csrfResponse = await fetch(
-        'http://localhost:5000/api/auth/csrf',
+        'https://cvpl-backend.onrender.com/api/auth/csrf',
         { credentials: 'include' }
       )
 
@@ -46,7 +46,7 @@ function LogoutButton() {
       }
 
       const response = await fetch(
-        'http://localhost:5000/api/auth/logout',
+        'https://cvpl-backend.onrender.com/api/auth/logout',
         {
           method: 'POST',
           credentials: 'include',

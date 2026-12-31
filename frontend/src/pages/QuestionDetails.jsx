@@ -3,7 +3,7 @@ import Editor from '@monaco-editor/react'
 import { Link, useParams } from 'react-router-dom'
 import ReactMarkdown from 'react-markdown'
 
-const API_URL = 'http://localhost:5000'
+const API_URL = 'https://cvpl-backend.onrender.com'
 
 function QuestionDetails() {
   const { assignmentId, questionId } = useParams()

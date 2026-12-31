@@ -17,7 +17,7 @@ function CreateAssignment() {
 
     try {
       const csrfResponse = await fetch(
-        'http://localhost:5000/api/auth/csrf',
+        'https://cvpl-backend.onrender.com/api/auth/csrf',
         { credentials: 'include' }
       )
 
@@ -28,7 +28,7 @@ function CreateAssignment() {
       }
 
       const response = await fetch(
-        'http://localhost:5000/api/assignments/',
+        'https://cvpl-backend.onrender.com/api/assignments/',
         {
           method: 'POST',
           credentials: 'include',

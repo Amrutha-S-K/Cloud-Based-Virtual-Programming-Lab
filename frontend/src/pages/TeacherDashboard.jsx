@@ -13,13 +13,13 @@ function TeacherDashboard() {
     async function loadDashboard() {
       try {
         const requests = await Promise.all([
-          fetch('http://localhost:5000/api/dashboard/teacher', {
+          fetch('https://cvpl-backend.onrender.com/api/dashboard/teacher', {
             credentials: 'include'
           }),
-          fetch('http://localhost:5000/api/assignments/teacher', {
+          fetch('https://cvpl-backend.onrender.com/api/assignments/teacher', {
             credentials: 'include'
           }),
-          fetch('http://localhost:5000/api/dashboard/teacher/submissions', {
+          fetch('https://cvpl-backend.onrender.com/api/dashboard/teacher/submissions', {
             credentials: 'include'
           })
         ])
@@ -56,7 +56,7 @@ function TeacherDashboard() {
 
   try {
     const csrfResponse = await fetch(
-      'http://localhost:5000/api/auth/csrf',
+      'https://cvpl-backend.onrender.com/api/auth/csrf',
       { credentials: 'include' }
     )
 
@@ -67,7 +67,7 @@ function TeacherDashboard() {
     }
 
     const response = await fetch(
-      `http://localhost:5000/api/assignments/${assignmentId}`,
+      `https://cvpl-backend.onrender.com/api/assignments/${assignmentId}`,
       {
         method: 'DELETE',
         credentials: 'include',

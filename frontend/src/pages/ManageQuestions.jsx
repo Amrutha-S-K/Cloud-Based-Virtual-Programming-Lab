@@ -14,7 +14,7 @@ function ManageQuestions() {
   async function loadQuestions() {
     try {
       const response = await fetch(
-        `http://localhost:5000/api/assignments/${assignmentId}/questions`,
+        `https://cvpl-backend.onrender.com/api/assignments/${assignmentId}/questions`,
         { credentials: 'include' }
       )
 
@@ -41,7 +41,7 @@ function ManageQuestions() {
 
     try {
       const csrfResponse = await fetch(
-        'http://localhost:5000/api/auth/csrf',
+        'https://cvpl-backend.onrender.com/api/auth/csrf',
         { credentials: 'include' }
       )
 
@@ -52,7 +52,7 @@ function ManageQuestions() {
       }
 
       const response = await fetch(
-        `http://localhost:5000/api/assignments/${assignmentId}/questions`,
+        `https://cvpl-backend.onrender.com/api/assignments/${assignmentId}/questions`,
         {
           method: 'POST',
           credentials: 'include',
@@ -98,7 +98,7 @@ function ManageQuestions() {
 
     try {
       const csrfResponse = await fetch(
-        'http://localhost:5000/api/auth/csrf',
+        'https://cvpl-backend.onrender.com/api/auth/csrf',
         { credentials: 'include' }
       )
 
@@ -109,7 +109,7 @@ function ManageQuestions() {
       }
 
       const response = await fetch(
-        `http://localhost:5000/api/assignments/questions/${questionId}`,
+        `https://cvpl-backend.onrender.com/api/assignments/questions/${questionId}`,
         {
           method: 'DELETE',
           credentials: 'include',

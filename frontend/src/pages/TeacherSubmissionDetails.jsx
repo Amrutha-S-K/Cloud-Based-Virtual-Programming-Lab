@@ -12,7 +12,7 @@ function TeacherSubmissionDetails() {
     async function loadSubmission() {
       try {
         const response = await fetch(
-          `http://localhost:5000/api/submissions/teacher/${submissionId}`,
+          `https://cvpl-backend.onrender.com/api/submissions/teacher/${submissionId}`,
           { credentials: 'include' }
         )
 

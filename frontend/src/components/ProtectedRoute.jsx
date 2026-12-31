@@ -9,7 +9,7 @@ function ProtectedRoute({ allowedRole, children }) {
     async function checkUser() {
       try {
         const response = await fetch(
-          'http://localhost:5000/api/auth/me',
+          'https://cvpl-backend.onrender.com/api/auth/me',
           { credentials: 'include' }
         )
 

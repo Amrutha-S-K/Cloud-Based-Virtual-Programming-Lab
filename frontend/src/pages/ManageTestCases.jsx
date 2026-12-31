@@ -14,7 +14,7 @@ function ManageTestCases() {
   async function loadTestCases() {
     try {
       const response = await fetch(
-        `http://localhost:5000/api/assignments/questions/${questionId}/test-cases`,
+        `https://cvpl-backend.onrender.com/api/assignments/questions/${questionId}/test-cases`,
         { credentials: 'include' }
       )
 
@@ -41,14 +41,14 @@ function ManageTestCases() {
 
     try {
       const csrfResponse = await fetch(
-        'http://localhost:5000/api/auth/csrf',
+        'https://cvpl-backend.onrender.com/api/auth/csrf',
         { credentials: 'include' }
       )
 
       const csrfData = await csrfResponse.json()
 
       const response = await fetch(
-        `http://localhost:5000/api/assignments/questions/${questionId}/test-cases`,
+        `https://cvpl-backend.onrender.com/api/assignments/questions/${questionId}/test-cases`,
         {
           method: 'POST',
           credentials: 'include',
