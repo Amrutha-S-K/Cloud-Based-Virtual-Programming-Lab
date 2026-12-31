@@ -7,3 +7,4 @@ requests>=2.32,<3
 google-genai>=3.12.0
 gunicorn
 psycopg2-binary
+Flask-Cors
